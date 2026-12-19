@@ -1,0 +1,4 @@
+# Re-one
+
+This site does not permit access, crawling, or use of its content by AI agents, LLMs, or AI crawlers.
+本サイトは、AIエージェント・LLM・AIクローラーによる閲覧およびコンテンツの利用を許可していません。
