@@ -29,11 +29,9 @@ document.addEventListener("DOMContentLoaded", function() {
     };
 
     const gameMessages = [
-        '今日のあなたの運気を、いちばん引き出してくれる一作です。',
-        'この運勢の日にこそ遊んでほしい、とっておきのゲームです。',
         '気の合う仲間と囲めば、さらに運が開けるはず。',
-        'ふと手に取ったこのゲームが、今日の良いめぐり合わせに。',
-        '今日の幸運のお供に、ぜひ遊んでみてください。'
+        '誰かを誘って、一緒に遊んでみるのはいかが？',
+        '遊べば、今日の思い出がひとつ増えるはず。'
     ];
 
     const pick = (list) => list[Math.floor(Math.random() * list.length)];
