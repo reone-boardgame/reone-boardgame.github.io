@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>おみくじ | Re-one</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="startScreen" class="screen">
+        <p class="eyebrow">Re-one</p>
+        <h1 class="title">運試し<span>おみくじ</span></h1>
+        <p class="lead">今日の運勢と、<br class="sp">あなたにおすすめのゲームを占います。</p>
+
+        <div class="shrine">
+            <div id="stick" class="stick"><span id="stickNumber"></span></div>
+            <div id="tube" class="tube">
+                <div class="tube-band"></div>
+                <div class="tube-label">御神籤</div>
+                <div class="tube-band"></div>
+            </div>
+        </div>
+
+        <button id="drawButton" class="btn btn-primary">おみくじを引く</button>
+    </main>
+
+    <main id="resultScreen" class="screen" hidden>
+        <article class="paper">
+            <header class="paper-head">
+                <span id="resultNumber"></span>
+            </header>
+
+            <section class="fortune">
+                <p id="fortuneName" class="fortune-name"></p>
+                <p id="fortuneMessage" class="fortune-message"></p>
+            </section>
+
+            <section id="gameSection" class="game" hidden>
+                <h2 class="game-heading">今日のおすすめ</h2>
+                <a id="gameLink" class="game-card" target="_top">
+                    <img id="gameImage" alt="">
+                    <span id="gameName" class="game-name"></span>
+                </a>
+                <p id="gameMessage" class="game-message"></p>
+                <a id="gameButton" class="btn btn-ghost" target="_top">作品ページを見る</a>
+            </section>
+        </article>
+
+        <div class="actions">
+            <button id="againButton" class="btn btn-primary">もう一度引く</button>
+            <button id="closeButton" class="btn btn-ghost">ホームに戻る</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
