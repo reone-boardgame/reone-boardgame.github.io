@@ -31,7 +31,9 @@ document.addEventListener("DOMContentLoaded", function() {
     const gameMessages = [
         '気の合う仲間と囲めば、さらに運が開けるはず。',
         '誰かを誘って、一緒に遊んでみるのはいかが？',
-        '遊べば、今日の思い出がひとつ増えるはず。'
+        '遊べば、今日の思い出がひとつ増えるはず。',
+        '気になったら、まずは作品ページをのぞいてみて。',
+        '少しだけ時間をとって、遊んでみるのはどう？'
     ];
 
     const pick = (list) => list[Math.floor(Math.random() * list.length)];
